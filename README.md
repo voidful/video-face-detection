@@ -2,6 +2,8 @@
 
 The code is designed for large amount of videos (>1k).
 
+Before processing a large collection, try two short synthetic clips with similar filenames and no real people. Check that the [frame sampler](sample-frames.sh) and [extraction script](extract.py) keep outputs separate and handle an empty detection result. [Entry point](main.py) · [Dependencies](requirements.txt)
+
 ## TODOs
 
 - [ ] optimize: accelerate frame sampling process
